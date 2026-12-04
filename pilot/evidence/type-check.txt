@@ -1,0 +1,7 @@
+> myrspoven-backoffice@1.0.0 pretype-check /Users/orkunyigit/Documents/repos/myrspoven/aida-research-iteration-01
+> node scripts/generate-routes.mjs
+
+✓ Generated src/routeTree.gen.ts
+
+> myrspoven-backoffice@1.0.0 type-check /Users/orkunyigit/Documents/repos/myrspoven/aida-research-iteration-01
+> tsc -b --noEmit

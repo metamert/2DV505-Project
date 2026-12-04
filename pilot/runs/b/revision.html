@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Växjö Film Weekend</title>
+    <style>
+      * { box-sizing: border-box; }
+      html { color-scheme: light; scroll-padding-top: 24px; }
+      body { margin: 0; background: #f5f0e5; color: #242d27; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.5; }
+      a { color: inherit; text-underline-offset: 4px; }
+      a:hover { opacity: .7; }
+      a:focus-visible { outline: 3px solid #a03721; outline-offset: 5px; }
+      .container { width: min(1040px, calc(100% - 48px)); margin-inline: auto; }
+      header { border-bottom: 1px solid #b9b9aa; }
+      .header-inner { min-height: 76px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+      .brand { font-family: Georgia, 'Times New Roman', serif; font-size: 24px; font-weight: 700; text-decoration: none; }
+      nav { display: flex; gap: 28px; font-size: 14px; }
+      .hero { padding: 38px 0 32px; border-bottom: 3px solid #242d27; }
+      .eyebrow { color: #953821; font-size: 14px; font-weight: 700; letter-spacing: .06em; margin: 0 0 12px; }
+      h1 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(38px, 5vw, 64px); line-height: 1.08; letter-spacing: -1.5px; margin: 0 0 16px; font-weight: 400; }
+      .intro { max-width: 650px; margin: 0 0 16px; color: #4c554d; }
+      .programme-link { color: #953821; font-weight: 700; font-size: 14px; }
+      #programme { padding-top: 24px; }
+      h2 { font-family: Georgia, 'Times New Roman', serif; font-size: 27px; line-height: 1.25; margin: 0 0 8px; font-weight: 400; }
+      .section-intro { color: #4c554d; margin: 0 0 18px; font-size: 14px; }
+      table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+      caption { text-align: left; color: #953821; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding-bottom: 10px; }
+      .time-column { width: 16%; }
+      .hall-column { width: 13%; }
+      thead { background: #242d27; color: #f5f0e5; }
+      thead th { padding: 10px 16px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; text-align: left; }
+      tbody th, tbody td { border-bottom: 1px solid #b9b9aa; padding: 19px 16px; vertical-align: top; text-align: left; }
+      tbody th { font-weight: 400; }
+      time { color: #953821; font-size: 23px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .film-title { display: block; font-family: Georgia, 'Times New Roman', serif; font-size: 23px; line-height: 1.25; }
+      .synopsis { color: #4c554d; font-size: 14px; margin: 5px 0 0; }
+      .hall { white-space: nowrap; font-size: 14px; padding-top: 24px; }
+      .tickets { margin-top: 26px; padding: 20px 24px; background: #e7e8da; border-left: 4px solid #953821; display: grid; grid-template-columns: 220px 1fr; gap: 24px; }
+      .tickets h2 { font-size: 25px; }
+      .tickets p { font-size: 14px; margin: 0; }
+      .tickets p + p { margin-top: 8px; }
+      footer { padding-block: 22px; color: #4c554d; font-size: 12px; }
+      @media (max-width: 600px) {
+        .container { width: calc(100% - 32px); }
+        .header-inner { flex-wrap: wrap; padding-block: 16px; gap: 10px; }
+        .brand { font-size: 22px; }
+        .hero { padding-block: 28px; }
+        h1 { letter-spacing: -.8px; }
+        h2 { font-size: 24px; }
+        .time-column { width: 22%; }
+        .hall-column { width: 20%; }
+        thead th { padding: 9px 6px; font-size: 11px; }
+        tbody th, tbody td { padding: 16px 6px; }
+        time { font-size: 18px; }
+        .film-title { font-size: 20px; }
+        .synopsis { font-size: 13px; }
+        .hall { font-size: 13px; padding-top: 19px; }
+        .tickets { grid-template-columns: 1fr; gap: 8px; padding: 18px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container header-inner">
+        <a class="brand" href="#">Växjö Film Weekend</a>
+        <nav aria-label="Main navigation">
+          <a href="#programme">Programme</a>
+          <a href="#tickets">Tickets</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Saturday 14 November 2026 · Växjö</p>
+        <h1 id="page-title">Stories worth sharing.</h1>
+        <p class="intro">Join us for a day of independent cinema, local stories and conversations in Växjö.</p>
+        <a class="programme-link" href="#programme">Explore the programme</a>
+      </section>
+      <section id="programme" aria-labelledby="programme-title">
+        <h2 id="programme-title">Three films. One shared experience.</h2>
+        <p class="section-intro">All screenings take place at our fictional festival venue, Växjö Community Cinema.</p>
+        <table>
+          <caption>Saturday programme</caption>
+          <colgroup><col class="time-column" /><col /><col class="hall-column" /></colgroup>
+          <thead><tr><th scope="col">Time</th><th scope="col">Film</th><th scope="col">Hall</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><time datetime="2026-11-14T14:00">14:00</time></td>
+              <th scope="row"><span class="film-title">The Lake at Dawn</span><p class="synopsis">A quiet journey through the lakes and lives of Småland.</p></th>
+              <td class="hall">Hall 1</td>
+            </tr>
+            <tr>
+              <td><time datetime="2026-11-14T16:30">16:30</time></td>
+              <th scope="row"><span class="film-title">Between the Pines</span><p class="synopsis">Two old friends find their way home through a changing town.</p></th>
+              <td class="hall">Hall 2</td>
+            </tr>
+            <tr>
+              <td><time datetime="2026-11-14T19:00">19:00</time></td>
+              <th scope="row"><span class="film-title">After the Last Bus</span><p class="synopsis">One evening, three strangers and an unexpected connection.</p></th>
+              <td class="hall">Hall 1</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="tickets" id="tickets" aria-labelledby="tickets-title">
+        <h2 id="tickets-title">Make a day of it.</h2>
+        <div>
+          <p>Single screening: 90 SEK. Day pass: 220 SEK. Student day pass: 150 SEK with valid student ID.</p>
+          <p>Buy tickets at the venue from 13:00 on the day. Subject to availability. No online booking.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="container">A fictional festival page for a student research pilot. No real tickets are sold.</footer>
+  </body>
+</html>
