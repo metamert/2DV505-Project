@@ -14,7 +14,7 @@ It reminds me of Bootstrap. I used to recognise a Bootstrap site from its button
 
 ## What I tried
 
-I tested two prompts in separate sessions. Both started from the same [festival page](pilot/baseline.html), which showed three films as cards.
+I tested two prompts in separate sessions. Both started from the same [festival page](pages/original.html), which showed three films as cards.
 
 **Prompt A**
 
@@ -26,7 +26,7 @@ I tested two prompts in separate sessions. Both started from the same [festival 
 
 ## Result
 
-[Version A](pilot/evidence/revision-a-1280x900.png) put the films in rows, even though I left the layout open. [Version B](pilot/evidence/revision-b-1280x900.png) used the timetable I asked for, but it actually looked more AI-generated to me.
+[Version A](screenshots/version-a.png) put the films in rows, even though I left the layout open. [Version B](screenshots/version-b.png) used the timetable I asked for, but it actually looked more AI-generated to me.
 
 That was close to what I expected. I had decided how to list the films, but the AI still chose the fonts, colours and spacing. I’m still unsure which detail gave me that feeling.
 
