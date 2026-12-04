@@ -1,4 +1,4 @@
-# 2DV505 — Design feedback
+# 2DV505 — Project
 
 Linnaeus University
 
